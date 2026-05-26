@@ -1,0 +1,24 @@
+{
+  "name": "ub-hwi/php-ncclims",
+  "description": "HTMX Dashboard Example",
+  "version": "1.0.0",
+  "type": "project",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Stephen A Potter",
+      "email": "sapotter@buffalo.edu"
+    }
+  ],
+  "php": ">=8.3",
+  "config": {
+    "platform": {
+      "php": "8.3.6"
+    },
+    "platform-check": true,
+    "optimize-autoloader": true
+  },
+  "require": {
+    "twig/twig": "^3.0"
+  }
+}

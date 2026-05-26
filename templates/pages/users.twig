@@ -1,0 +1,35 @@
+<h2 class="text-3xl font-semibold mb-8 text-gray-800">Users Management</h2>
+
+<div class="flex justify-between items-center mb-6">
+    <input type="text" placeholder="Search users..."
+           class="pl-10 pr-4 py-3 border border-gray-300 rounded-lg w-80 focus:outline-none focus:border-blue-500">
+    <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium">
+        + Add New User
+    </button>
+</div>
+
+<div class="bg-white rounded-xl shadow-sm overflow-hidden">
+    <table class="w-full">
+        <thead class="bg-gray-50 border-b">
+        <tr>
+            <th class="py-4 px-6 text-left">Name</th>
+            <th class="py-4 px-6 text-left">Email</th>
+            <th class="py-4 px-6 text-left">Role</th>
+            <th class="py-4 px-6 text-left">Status</th>
+            <th class="py-4 px-6 text-center">Actions</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+        <tr class="hover:bg-gray-50">
+            <td class="py-4 px-6">John Smith</td>
+            <td class="py-4 px-6 text-gray-600">john@example.com</td>
+            <td class="py-4 px-6"><span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Admin</span></td>
+            <td class="py-4 px-6"><span class="text-green-600 font-medium">Active</span></td>
+            <td class="py-4 px-6 text-center">
+                <button class="text-blue-600 hover:text-blue-700 mr-4">Edit</button>
+                <button class="text-red-600 hover:text-red-700">Delete</button>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</div>

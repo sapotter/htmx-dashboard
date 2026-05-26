@@ -1,0 +1,58 @@
+# PHP & Composer
+/vendor/
+/composer.lock
+/.junie/
+
+# Twig Cache
+/var/cache/twig/
+var/cache/
+
+# Environment & Configuration
+.env
+.env.local
+.env.*.local
+
+# IDE / Editor files
+.idea/               # PhpStorm
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+error_log
+access_log
+
+# Temporary files
+tmp/
+temp/
+cache/
+*.tmp
+
+# PHPUnit (if you add tests later)
+phpunit.xml
+.phpunit.result.cache
+
+# Build / Asset files (if you expand later)
+node_modules/
+npm-debug.log
+yarn-error.log
+public/build/
+
+# Sensitive files
+*.key
+*.pem
+*.crt
+
+# Twig cache
+/var/

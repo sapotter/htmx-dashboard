@@ -1,0 +1,50 @@
+<aside class="w-72 bg-gray-900 border-r border-gray-700 flex flex-col">
+    <div class="p-6">
+        <nav class="space-y-1">
+            <a href="index.php?page=home"
+               hx-get="index.php?page=home"
+               hx-target="#content-area"
+               hx-push-url="true"
+               class="sidebar-link flex items-center gap-3 px-4 py-3 rounded-lg text-gray-300 hover:text-white {% if current_page == 'home' %}sidebar-link-active{% endif %}">
+                <span>🏠</span>
+                <span>Dashboard Home</span>
+            </a>
+
+            <a href="index.php?page=reports"
+               hx-get="index.php?page=reports"
+               hx-target="#content-area"
+               hx-push-url="true"
+               class="sidebar-link flex items-center gap-3 px-4 py-3 rounded-lg text-gray-300 hover:text-white {% if current_page == 'reports' %}sidebar-link-active{% endif %}">
+                <span>📊</span>
+                <span>Reports</span>
+            </a>
+
+            <a href="index.php?page=users"
+               hx-get="index.php?page=users"
+               hx-target="#content-area"
+               hx-push-url="true"
+               class="sidebar-link flex items-center gap-3 px-4 py-3 rounded-lg text-gray-300 hover:text-white {% if current_page == 'users' %}sidebar-link-active{% endif %}">
+                <span>👥</span>
+                <span>Users</span>
+            </a>
+
+            <a href="index.php?page=settings"
+               hx-get="index.php?page=settings"
+               hx-target="#content-area"
+               hx-push-url="true"
+               class="sidebar-link flex items-center gap-3 px-4 py-3 rounded-lg text-gray-300 hover:text-white {% if current_page == 'settings' %}sidebar-link-active{% endif %}">
+                <span>⚙️</span>
+                <span>Settings</span>
+            </a>
+
+            <a href="index.php?page=example_form"
+               hx-get="index.php?page=example_form"
+               hx-target="#content-area"
+               hx-push-url="true"
+               class="sidebar-link flex items-center gap-3 px-4 py-3 rounded-lg text-gray-300 hover:text-white {% if current_page == 'example_form' %}sidebar-link-active{% endif %}">
+                <span>📝</span>
+                <span>Test Form (CSRF)</span>
+            </a>
+        </nav>
+    </div>
+</aside>
